@@ -1,0 +1,22 @@
+body {
+    font-family: Arial,  sans-serif; /* Familia de fuentes */
+    font-size: 11px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: #f5f2f2; /* El color del fondo de la página web */
+    animation: color-chang 5s infinite;
+}
+
+@keyframes color-change {
+  0%   { color: rgb(225, 2, 255); }
+  50%  { color: rgb(250, 0, 208); }
+  100% { color: rgb(255, 0, 234); }
+}
+
+@keyframes color-chang {
+  0%   { color: rgb(2, 1, 80); }
+  25%   { color: rgb(13, 1, 128) }
+  50%  { color: rgb(33, 2, 204); }
+  75%   { color: rgb(2, 112, 255); }
+  100% { color: rgb(0, 174, 255); }
+  
+}
+ h1:hover { animation: color-change 3s infinite; }
